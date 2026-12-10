@@ -1,0 +1,27 @@
+{
+  "name": "reservoulabou-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "node scripts/start-expo.js",
+    "android": "node scripts/start-expo.js --android",
+    "ios": "node scripts/start-expo.js --ios",
+    "web": "node scripts/start-expo.js --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.18",
+    "expo": "~58.0.0",
+    "expo-build-properties": "~58.0.12",
+    "expo-notifications": "~58.1.11",
+    "expo-secure-store": "~58.0.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.3"
+  }
+}

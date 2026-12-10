@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "ReservouLabou Mobile",
+    "slug": "reservoulabou-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "android": {
+      "package": "br.com.reservoulabou.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "br.com.reservoulabou.mobile"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "90a01ca3-0df9-47fd-b109-ae06848a5a82"
+      }
+    }
+  }
+}
